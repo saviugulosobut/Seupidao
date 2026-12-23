@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "seupidao",
   "version": "1.0.0",
-  "name": "Seupidao Minerador",
+  "name": "Seupidao Cacador de Bases",
   "environment": "client",
-  "entrypoints": { "client": ["seupidao.Minerador"] },
+  "entrypoints": { "client": ["seupidao.Cacador"] },
   "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16", "fabric-api": "*", "baritone": "*" }
 }
